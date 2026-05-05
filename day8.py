@@ -52,3 +52,7 @@ if __name__ == "__main__":
         sheet_name=0,  # 如果你的质检表都在第一个工作表，直接用0；如果是固定工作表名，比如"质检记录"，就填字符串
         output_name="mamatintin的工厂质检汇总表.xlsx"
     )
+
+
+
+
